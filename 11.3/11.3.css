@@ -1,0 +1,20 @@
+div {
+    width: 500px;
+    height: 400px;
+    /* background-color: pink; */
+}
+
+div > p {
+    width: 70%;
+    height: 50%;
+}
+
+.p_1 {
+    background-color: yellow;
+    box-sizing: content-box;
+}
+
+.p_2 {
+    background-color: violet;
+    box-sizing: border-box;
+}

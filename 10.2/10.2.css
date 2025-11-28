@@ -1,0 +1,13 @@
+p {
+    width: 90%;
+    margin: 1em;
+    padding: 0.7em;
+    border: 1px solid green;
+    line-height: 1.3em;
+    text-align: justify;
+    column-count: 2;
+}
+
+h1, h2 {
+    text-align: center;
+}

@@ -1,0 +1,22 @@
+p {
+    width: 500px;
+    padding: 1em;
+}
+
+#p_1 {
+    background-color: orange;
+    text-align: right;
+}
+
+#p_2 {
+    background-color: violet;
+    text-align: left;
+}
+
+#p_1 span[class] {
+    text-decoration: underline;
+}
+
+p:nth-of-type(2) span{
+    text-decoration: underline;
+}

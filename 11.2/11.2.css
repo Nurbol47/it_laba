@@ -1,0 +1,21 @@
+div {
+    width: 500px;
+    height: 400px;
+}
+
+.p_1 {
+    background-color: yellow; 
+    min-width: 400px;   
+    min-height: 150px;
+}
+
+.p_2 {
+    background-color: violet;
+    max-width: 400px;
+    max-height: 150px;
+}
+
+div > p {
+    width: 70%;
+    height: 50%;
+}

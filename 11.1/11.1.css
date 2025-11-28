@@ -1,0 +1,17 @@
+p {
+    background-color: yellow;
+}
+
+p+p {
+    background-color: violet;
+}
+
+div {
+    width: 500px;
+    height: 400px;
+}
+
+div > p {
+    width: 80%; /*400px*/
+    height: 40%; /*160px*/
+}

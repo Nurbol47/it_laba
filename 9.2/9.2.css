@@ -1,0 +1,33 @@
+table {
+    width: 70%;
+    margin: 3em;
+    border: 1px solid green;
+    background-color: pink;
+    border-collapse: separate;
+}
+
+caption,
+td {
+    padding: 0.5em;
+    /* border: 1px solid; */
+}
+
+caption {
+    text-align: right;
+}
+
+td:first-child,
+th:first-child {
+    border: none;
+}
+
+.table_1 {
+    border-collapse: separate;
+    border-spacing: 0.3em;
+    caption-side: top;
+    empty-cells: show;
+}
+
+.table_2 {
+    border-spacing: 0.9em;
+}

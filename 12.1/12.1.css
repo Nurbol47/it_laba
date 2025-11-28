@@ -1,0 +1,31 @@
+table {
+    margin: 3em;
+}
+
+caption {
+    margin-bottom: 0.2em;
+}
+
+td {
+    padding: 0.5em;
+}
+
+table, td {
+    border: 1px solid;
+    border-collapse: collapse;
+}
+
+table a {
+    text-decoration: none;
+    border-bottom-width: 2px;
+}
+
+#first {
+    border-bottom-style: dashed;
+    border-bottom-color: orange;
+}
+
+#second {
+    border-bottom-style: dotted;
+    border-bottom-color: green;
+}

@@ -1,0 +1,15 @@
+.list_1, .list_2 {
+    width: 500px;
+}
+
+.list_1 {
+    background-color: orange;
+    list-style-type: decimal;
+    list-style-position: outside;
+}
+
+.list_2 {
+    background-color: violet;
+    list-style-type: square;
+    list-style-position: inside;
+}

@@ -1,0 +1,56 @@
+p {
+    width: 300px;
+    margin: auto;
+    margin-top: 0px;
+    padding: 0.5em;
+    padding-left: 1.5em;
+    font-family: gabriola;
+    font-size: 1.5em;
+    border: 1px;
+}
+
+p:first-of-type {
+    margin-top: 1em;
+}
+
+.red {
+    background-color: red;
+    border: 1px solid red;
+    box-shadow: 0 0 40px 50px red;
+}
+
+.orange {
+    background-color: orange;
+    border: 1px solid orange;
+    box-shadow: 0 0 40px 50px orange;
+}
+
+.yellow {
+    background-color: yellow;
+    border: 1px solid yellow;
+    box-shadow: 0 0 40px 50px yellow;
+}
+
+.green {
+    background-color: green;
+    border: 1px solid green;
+    box-shadow: 0 0 40px 50px green;
+}
+
+.skyblue {
+    background-color: skyblue;
+    border: 1px solid skyblue;
+    box-shadow: 0 0 40px 50px skyblue;
+}
+
+.blue {
+    background-color: blue;
+    border: 1px solid blue;
+    box-shadow: 0 0 40px 50px blue;
+}
+
+.violet {
+    background-color: violet;
+    border: 1px solid violet;
+    box-shadow: 0 0 40px 50px violet;
+}

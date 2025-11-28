@@ -1,0 +1,29 @@
+form {
+    margin: auto;
+    margin-top: 3em;
+    padding: 1em;
+    width: 250px;
+    height: 110px;
+    border-radius: 0.5em;
+    box-shadow: 4px 3px 8px 3px grey;
+}
+
+/* [name="first_name"], [name="last_name"]{
+    border: none;
+    outline: 1px solid grey;
+}
+
+[name="first_name"]:focus, [name="last_name"]:focus{
+    outline-width: 2px;
+} */
+
+[name="first_name"], [name="last_name"]{
+    border: 1px solid grey;
+    box-sizing: border-box;
+    outline: none;
+}
+
+[name="first_name"]:focus, [name="last_name"]:focus{
+    border-width: 2px;
+}
+
