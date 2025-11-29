@@ -1,0 +1,66 @@
+/* ИСПРАВЛЕНИЕ 1: box-sizing должен быть универсальным */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+/* Удаляем body { box-sizing: border-box; } */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    position:relative;
+    /* Добавьте высоту, чтобы #main_block знал, где начинаться */
+    height: 80px; 
+}
+
+#log {
+    background-color: lightblue;
+    height: 80px;
+    width: 100px;
+    position:absolute;
+    left: 0;
+}
+
+#header_content {
+    background-color: pink;
+    overflow: hidden;
+    height: 80px;
+    position: relative;
+    /* ИСПРАВЛЕНИЕ 2: Смещение и заполнение ширины */
+    left: 100px; /* Смещает блок после #log */
+    width: calc(100% - 100px); /* Заполняет оставшееся пространство */
+}
+
+#main_block {
+    position:relative;
+}
+
+#aside_adv_1 {
+    background-color: yellow;
+    height: 300px;
+    width: 150px;
+    position: absolute;
+    left: 0;
+}
+
+#aside_adv_2 {
+    background-color: orange;
+    height: 300px;
+    width: 150px;
+    position: absolute;
+    right: 0;
+}
+
+#content_block {
+    background-color: aqua;
+    height: 300px;
+    position: relative;
+    /* Контент начинается после левой колонки (150px) */
+    left: 150px; 
+    /* calc(100% - 150px - 150px) - Вычитаем ширину обеих рекламных колонок */
+    width: calc(100% - 300px);
+}

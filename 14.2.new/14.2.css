@@ -1,0 +1,27 @@
+p {
+    width: 500px;
+    margin: auto;
+    margin-top: 1em;
+    padding: 1em;
+    border: 1px solid grey;
+    text-shadow: 2px 1px 5px 3px grey;
+    background-image: url("bg_light_1.png");
+    background-repeat: repeat;
+}
+
+h1 {
+    font-size: 0.9em;
+    text-align: center;
+}
+
+img {
+    margin: auto;
+    width: 240px;
+    height: 200px;
+    border: 1px solid black;
+}
+
+body {
+    background-image: url("bg_light_3.png");
+    background-size: 300%;
+}

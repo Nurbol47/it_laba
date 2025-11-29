@@ -1,0 +1,7 @@
+input {
+    background-image: linear-gradient(to right, #CCC, #FFF);
+}
+
+input:hover {
+    background-image: linear-gradient(to right, #999, #FFF)
+}

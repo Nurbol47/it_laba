@@ -1,0 +1,43 @@
+div {
+    text-align: center;
+    height: 50px;
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#log {
+    background-color: pink;
+}
+
+#header_content {
+    background-color: aqua;
+    flex-grow: 1;
+}
+
+#main_block {
+    display: flex;
+}
+
+#aside_block {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#aside_adv_1 {
+    background-color: lightcoral;
+
+}
+
+#aside_adv_2 {
+    background-color: lightseagreen;
+}
+
+#content_block {
+    background-color: lightgreen;
+    flex-grow: 1;
+}

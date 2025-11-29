@@ -1,0 +1,11 @@
+#first {
+    background-color: pink;
+    /* position: absolute; */
+}
+
+#second {
+    background-color: aqua;
+    position: relative;
+    top: -35px;
+    right: -200px;
+}

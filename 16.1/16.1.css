@@ -1,0 +1,14 @@
+div {
+    display: inline;
+    opacity: 0.5;
+}
+
+#first:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+#second:hover {
+    opacity: 1;
+    cursor: crosshair;
+}

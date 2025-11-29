@@ -1,0 +1,20 @@
+#header {
+    background-color: lightgreen;
+}
+
+#aside_menu {
+    background-color: aqua;
+    width: 200px;
+    height: 500px;
+    position: absolute;
+    box-sizing: border-box;
+}
+
+#content_block {
+    background-color: pink;
+    z-index: 100;
+    position: absolute;
+    height: 500px;
+    left: 200px;
+    width: calc(100% - 200px);
+}
